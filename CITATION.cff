@@ -1,0 +1,53 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《生生堂醫譚》（中神琴溪口授，寬政八年刊，千葉大學附屬圖書館亥鼻分館，國書 300054586） / Seiseidō itan — Nakagami Kinkei on Medical Training and Case Histories in Edo Japan (1796)",
+  "url": "https://github.com/poplolioi11/chiba-300054586-seiseido-idan/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-26",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "江戶時代",
+    "Edo period",
+    "漢方醫學",
+    "Kampo medicine",
+    "醫學教育",
+    "Medical education",
+    "師徒傳授",
+    "Apprenticeship",
+    "醫案",
+    "Medical case histories",
+    "醫學閱讀史",
+    "History of medical reading",
+    "傷寒論",
+    "Shanghan lun",
+    "脈診",
+    "Pulse diagnosis",
+    "針術史",
+    "History of acupuncture",
+    "京都",
+    "Kyoto",
+    "片假名",
+    "Katakana",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "數位人文",
+    "Digital humanities",
+    "古籍轉錄",
+    "Historical text transcription"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054586-seiseido-idan",
+  "license": "CC-BY-4.0"
+}
