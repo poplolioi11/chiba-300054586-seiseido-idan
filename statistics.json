@@ -2,9 +2,10 @@
   "frames": 65,
   "layout_regions": 1835,
   "units": 1131,
-  "marked_groups": 4,
-  "gap_signs": 1,
-  "annotation_rows": 175,
+  "marked_groups": 80,
+  "gap_signs": 0,
+  "annotation_rows": 80,
   "reading_frames": 61,
-  "reading_units": 1131
+  "reading_units": 1131,
+  "decisions": 1246
 }
