@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25649679",
+  "concept_doi": "10.5281/zenodo.25649621",
+  "base_archive_sha256": "69e4c2e7dc272207a734bb3e43b1653342e8a0ae98573c3c9c12147ca4c3f45e",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 38,
+      "unit": "038R09",
+      "start": 21,
+      "end": 22,
+      "before": "劑",
+      "after": "剤",
+      "decision": "採用",
+      "reason": "吐與ヲ間右為刂，左上文形下部齊省，支持剤。",
+      "source_image_sha256": "64e6941297d2745a4d8a0906c043a76380282980cff96006ebed9609b0a758d6",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054586/v4/CBUL/CBUL-10185/CBUL-10185-00037.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        2684,
+        860,
+        2906,
+        3085
+      ],
+      "bbox_image_sha256": "64e6941297d2745a4d8a0906c043a76380282980cff96006ebed9609b0a758d6"
+    }
+  ]
+}
